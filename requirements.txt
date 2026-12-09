@@ -1,4 +1,4 @@
-tensorflow-cpu==2.xx.x
-keras==3.xx.x
-numpy==x.x.x
+tensorflow-cpu==2.21.0
+keras==3.15.1
+numpy==2.4.6
 pillow
