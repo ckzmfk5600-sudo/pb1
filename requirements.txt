@@ -1,0 +1,4 @@
+tensorflow-cpu==2.xx.x
+keras==3.xx.x
+numpy==x.x.x
+pillow
